@@ -367,3 +367,4 @@ Screenshots are stored in `screenshots/`:
 ## 25. Conclusion
 
 SwiftParcel demonstrates a complete, production-structured MERN stack architecture satisfying all five examination tasks: React routing and state architecture, lazy-loaded code splitting, Express REST API with JWT/RBAC middleware, Mongoose schema validation and business rules, and performance/asynchronous processing with `node-cache` and `EventEmitter`.
+# itue301-exam-D25AIML086-D_Batch
